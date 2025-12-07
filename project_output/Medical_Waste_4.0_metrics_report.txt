@@ -1,0 +1,46 @@
+REPORT: Medical_Waste_4.0
+==================================================
+
+SUMMARY
+Classifier: SVM
+Best Params: {'C': 100, 'gamma': 'auto', 'kernel': 'sigmoid'}
+Accuracy: 98.23%
+
+CLASSIFICATION REPORT
+                      precision    recall  f1-score   support
+
+               gauze     0.9873    1.0000    0.9936        78
+    glove_pair_latex     0.9403    0.9545    0.9474        66
+  glove_pair_nitrile     0.9692    0.9545    0.9618        66
+  glove_pair_surgery     1.0000    1.0000    1.0000        60
+  glove_single_latex     0.9661    0.9344    0.9500        61
+glove_single_nitrile     0.9559    0.9701    0.9630        67
+glove_single_surgery     1.0000    1.0000    1.0000        61
+         medical_cap     1.0000    1.0000    1.0000        61
+     medical_glasses     1.0000    1.0000    1.0000        64
+     shoe_cover_pair     0.9718    0.9857    0.9787        70
+   shoe_cover_single     0.9836    0.9677    0.9756        62
+           test_tube     1.0000    1.0000    1.0000        73
+           urine_bag     1.0000    1.0000    1.0000        60
+
+            accuracy                         0.9823       849
+           macro avg     0.9826    0.9821    0.9823       849
+        weighted avg     0.9824    0.9823    0.9823       849
+
+
+CONFUSION MATRIX
+Confusion Matrix (Rows: True, Columns: Predicted):
+                      gauze  glove_pair_latex  glove_pair_nitrile  glove_pair_surgery  glove_single_latex  glove_single_nitrile  glove_single_surgery  medical_cap  medical_glasses  shoe_cover_pair  shoe_cover_single  test_tube  urine_bag
+gauze                    78                 0                   0                   0                   0                     0                     0            0                0                0                  0          0          0
+glove_pair_latex          1                63                   0                   0                   2                     0                     0            0                0                0                  0          0          0
+glove_pair_nitrile        0                 0                  63                   0                   0                     3                     0            0                0                0                  0          0          0
+glove_pair_surgery        0                 0                   0                  60                   0                     0                     0            0                0                0                  0          0          0
+glove_single_latex        0                 4                   0                   0                  57                     0                     0            0                0                0                  0          0          0
+glove_single_nitrile      0                 0                   2                   0                   0                    65                     0            0                0                0                  0          0          0
+glove_single_surgery      0                 0                   0                   0                   0                     0                    61            0                0                0                  0          0          0
+medical_cap               0                 0                   0                   0                   0                     0                     0           61                0                0                  0          0          0
+medical_glasses           0                 0                   0                   0                   0                     0                     0            0               64                0                  0          0          0
+shoe_cover_pair           0                 0                   0                   0                   0                     0                     0            0                0               69                  1          0          0
+shoe_cover_single         0                 0                   0                   0                   0                     0                     0            0                0                2                 60          0          0
+test_tube                 0                 0                   0                   0                   0                     0                     0            0                0                0                  0         73          0
+urine_bag                 0                 0                   0                   0                   0                     0                     0            0                0                0                  0          0         60

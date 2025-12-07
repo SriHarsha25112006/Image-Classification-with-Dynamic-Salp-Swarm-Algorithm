@@ -1,0 +1,12 @@
+Metric,Value
+Final_Classifier,SVM
+Best_Params,"{'C': 10, 'gamma': 'scale', 'kernel': 'rbf'}"
+Final_Test_Accuracy,0.9959795321637427
+Best_DSSA_Acc_Val,1.0
+Avg_DSSA_Acc_All,0.6623346212387309
+StdDev_DSSA_Acc,0.4686555413995365
+DSSA_Best_Fit,0.0007421875000000007
+Orig_Feats,512
+Selected_Feats,89
+Reduction_Rate,82.6171875
+Elapsed_Secs,30282.84078025818

@@ -1,0 +1,62 @@
+REPORT: UC_Merced
+==================================================
+
+SUMMARY
+Classifier: SVM
+Best Params: {'C': 1, 'gamma': 'scale', 'kernel': 'rbf'}
+Accuracy: 99.05%
+
+CLASSIFICATION REPORT
+                   precision    recall  f1-score   support
+
+     agricultural     1.0000    1.0000    1.0000        20
+         airplane     1.0000    1.0000    1.0000        20
+  baseballdiamond     1.0000    1.0000    1.0000        20
+            beach     1.0000    1.0000    1.0000        20
+        buildings     1.0000    1.0000    1.0000        20
+        chaparral     1.0000    1.0000    1.0000        20
+ denseresidential     0.9524    1.0000    0.9756        20
+           forest     1.0000    1.0000    1.0000        20
+          freeway     1.0000    0.9500    0.9744        20
+       golfcourse     1.0000    1.0000    1.0000        20
+           harbor     1.0000    1.0000    1.0000        20
+     intersection     1.0000    1.0000    1.0000        20
+mediumresidential     0.9500    0.9500    0.9500        20
+   mobilehomepark     1.0000    1.0000    1.0000        20
+         overpass     0.9524    1.0000    0.9756        20
+       parkinglot     1.0000    1.0000    1.0000        20
+            river     1.0000    1.0000    1.0000        20
+           runway     1.0000    1.0000    1.0000        20
+sparseresidential     1.0000    0.9500    0.9744        20
+     storagetanks     1.0000    1.0000    1.0000        20
+      tenniscourt     0.9500    0.9500    0.9500        20
+
+         accuracy                         0.9905       420
+        macro avg     0.9907    0.9905    0.9905       420
+     weighted avg     0.9907    0.9905    0.9905       420
+
+
+CONFUSION MATRIX
+Confusion Matrix (Rows: True, Columns: Predicted):
+                   agricultural  airplane  baseballdiamond  beach  buildings  chaparral  denseresidential  forest  freeway  golfcourse  harbor  intersection  mediumresidential  mobilehomepark  overpass  parkinglot  river  runway  sparseresidential  storagetanks  tenniscourt
+agricultural                 20         0                0      0          0          0                 0       0        0           0       0             0                  0               0         0           0      0       0                  0             0            0
+airplane                      0        20                0      0          0          0                 0       0        0           0       0             0                  0               0         0           0      0       0                  0             0            0
+baseballdiamond               0         0               20      0          0          0                 0       0        0           0       0             0                  0               0         0           0      0       0                  0             0            0
+beach                         0         0                0     20          0          0                 0       0        0           0       0             0                  0               0         0           0      0       0                  0             0            0
+buildings                     0         0                0      0         20          0                 0       0        0           0       0             0                  0               0         0           0      0       0                  0             0            0
+chaparral                     0         0                0      0          0         20                 0       0        0           0       0             0                  0               0         0           0      0       0                  0             0            0
+denseresidential              0         0                0      0          0          0                20       0        0           0       0             0                  0               0         0           0      0       0                  0             0            0
+forest                        0         0                0      0          0          0                 0      20        0           0       0             0                  0               0         0           0      0       0                  0             0            0
+freeway                       0         0                0      0          0          0                 0       0       19           0       0             0                  0               0         1           0      0       0                  0             0            0
+golfcourse                    0         0                0      0          0          0                 0       0        0          20       0             0                  0               0         0           0      0       0                  0             0            0
+harbor                        0         0                0      0          0          0                 0       0        0           0      20             0                  0               0         0           0      0       0                  0             0            0
+intersection                  0         0                0      0          0          0                 0       0        0           0       0            20                  0               0         0           0      0       0                  0             0            0
+mediumresidential             0         0                0      0          0          0                 1       0        0           0       0             0                 19               0         0           0      0       0                  0             0            0
+mobilehomepark                0         0                0      0          0          0                 0       0        0           0       0             0                  0              20         0           0      0       0                  0             0            0
+overpass                      0         0                0      0          0          0                 0       0        0           0       0             0                  0               0        20           0      0       0                  0             0            0
+parkinglot                    0         0                0      0          0          0                 0       0        0           0       0             0                  0               0         0          20      0       0                  0             0            0
+river                         0         0                0      0          0          0                 0       0        0           0       0             0                  0               0         0           0     20       0                  0             0            0
+runway                        0         0                0      0          0          0                 0       0        0           0       0             0                  0               0         0           0      0      20                  0             0            0
+sparseresidential             0         0                0      0          0          0                 0       0        0           0       0             0                  0               0         0           0      0       0                 19             0            1
+storagetanks                  0         0                0      0          0          0                 0       0        0           0       0             0                  0               0         0           0      0       0                  0            20            0
+tenniscourt                   0         0                0      0          0          0                 0       0        0           0       0             0                  1               0         0           0      0       0                  0             0           19

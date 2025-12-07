@@ -1,0 +1,12 @@
+Metric,Value
+Final_Classifier,SVM
+Best_Params,"{'C': 100, 'gamma': 'auto', 'kernel': 'sigmoid'}"
+Final_Test_Accuracy,0.9823321554770318
+Best_DSSA_Acc_Val,1.0
+Avg_DSSA_Acc_All,0.6335319255907491
+StdDev_DSSA_Acc,0.46763947775162773
+DSSA_Best_Fit,0.0031250000000000028
+Orig_Feats,512
+Selected_Feats,221
+Reduction_Rate,56.8359375
+Elapsed_Secs,4541.399987220764

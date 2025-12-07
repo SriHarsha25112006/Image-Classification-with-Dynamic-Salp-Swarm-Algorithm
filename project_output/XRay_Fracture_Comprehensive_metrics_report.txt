@@ -1,0 +1,24 @@
+REPORT: XRay_Fracture_Comprehensive
+==================================================
+
+SUMMARY
+Classifier: SVM
+Best Params: {'C': 10, 'gamma': 'scale', 'kernel': 'rbf'}
+Accuracy: 99.60%
+
+CLASSIFICATION REPORT
+                          precision    recall  f1-score   support
+
+Comminuted Bone Fracture     0.9959    0.9966    0.9963      1474
+    Simple Bone Fracture     0.9960    0.9952    0.9956      1262
+
+                accuracy                         0.9960      2736
+               macro avg     0.9960    0.9959    0.9960      2736
+            weighted avg     0.9960    0.9960    0.9960      2736
+
+
+CONFUSION MATRIX
+Confusion Matrix (Rows: True, Columns: Predicted):
+                          Comminuted Bone Fracture  Simple Bone Fracture
+Comminuted Bone Fracture                      1469                     5
+Simple Bone Fracture                             6                  1256
